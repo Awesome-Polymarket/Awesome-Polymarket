@@ -81,6 +81,7 @@
 - [Polymarket Gamma API](https://gamma-api.polymarket.com/) - Official market metadata and event data API
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
 - [Bitquery Polymarket GraphQL](https://graphql.bitquery.io/) - Blockchain data and smart contract events for on-chain analytics
+- [PerpMeter Polymarket meter](https://perpmeter.com/polymarket/) - Positioning of profitable Polymarket wallets on live Bitcoin markets, with a free keyless JSON feed
 
 ### Forums & Discussion
 
