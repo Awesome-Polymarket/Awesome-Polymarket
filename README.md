@@ -81,6 +81,7 @@
 - [Polymarket Gamma API](https://gamma-api.polymarket.com/) - Official market metadata and event data API
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
 - [Bitquery Polymarket GraphQL](https://graphql.bitquery.io/) - Blockchain data and smart contract events for on-chain analytics
+- [Dissonance.fi](https://dissonance.fi) - Cross-venue price-gap signals between Polymarket, Kalshi and other prediction markets, checked after fees and order-book depth, over REST and WebSocket
 
 ### Forums & Discussion
 
