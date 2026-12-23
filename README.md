@@ -48,6 +48,7 @@
 - [PolyxBot](https://t.me/polyxbot) - AI-powered intelligence tool with whale tracking and predictive signals
 - [Polycool Bot](https://t.me/polycoolapp_bot) - Copy-trading tool for following winning wallets and profitable whales
 - [PolyAlertHub](https://t.me/polyalerthub) - Alert system with whale tracking, volatility monitoring, and multi-channel alerts
+- [ProbCall](https://probcall.com) - Free Telegram (@probcall_alerts) and TradingView CALL/SKIP alerts for Polymarket BTC 5-minute Up/Down markets, with a public live record (https://probcall.com/record).
 
 ## API Libraries & SDKs
 
