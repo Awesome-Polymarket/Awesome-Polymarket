@@ -34,6 +34,8 @@
 
 - [HowtoMakeMoneyonPolymarket](https://github.com/HowtoMakeMoneyonPolymarket/HowtoMakeMoneyonPolymarket) - The #1 non-custodial trading terminal for Polymarket prediction markets. Capture live sports & political arbitrage spreads with zero-latency WebSocket scanning.
 
+- [ProbDeck](https://probdeck.com) - Free real-time Polymarket and Kalshi odds screen with an after-fee arbitrage and +EV scanner, a live whale tracker (https://probdeck.com/whales) and free alerts. No sign-up.
+
 
 ### Copy Trading
 
